@@ -128,7 +128,9 @@ export default function Studio() {
                         </div>
                         <div className='flex justify-center pb-12'>
                             <p className='text-center pb-8 leading-[60px] text-[28px] tracking-[3px]'>
-                                本棚に置いてある楽譜や本も、大切に扱っていただけるのであれば、ご自由にご覧ください
+                                本棚に置いてある楽譜や本も、大切に扱っていただけるのであれば、
+                                <br />
+                                ご自由にご覧ください
                             </p>
                         </div>
                     </div>
