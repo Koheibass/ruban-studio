@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 
@@ -11,6 +12,7 @@ import TopSliderMobile from '@/components/TopSliderMobile';
 export default function Terms() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='特定商取引法に基づく表記' description='ピアノスタジオ リュバンの特定商取引法に基づく表記です。運営者、所在地、支払方法、キャンセル規定を記載しています。' path='/terms' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>

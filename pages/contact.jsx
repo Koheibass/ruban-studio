@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
@@ -9,6 +10,7 @@ import { Footer } from '@/components/Footer';
 export default function Contact() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='お問い合わせ' description='ピアノスタジオ リュバンへのお問い合わせ、予約の変更、企業からのご依頼はこちらのフォームからどうぞ。' path='/contact' />
             <AppNav />
             <main className="grow bg-[#ffffff] px-4 lg:px-20" id="use">
                 <section className="pb-8">

@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import { SectionNews } from '@/components/News/SectionNews';
@@ -14,6 +15,7 @@ import TopPc from './topPC';
 export default function Home() {
   return (
     <div className="flex flex-col relativ min-h-lvh font-noto">
+      <Seo path='/' />
       <AppNav />
       <div className='sm:block hidden'><TopSlider /></div>
       <div className='sm:hidden'><TopSliderMobile /></div>

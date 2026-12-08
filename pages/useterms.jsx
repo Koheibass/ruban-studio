@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 
@@ -12,6 +13,7 @@ import TopSliderMobile from '@/components/TopSliderMobile';
 export default function useTerms() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='利用規約' description='ピアノスタジオ リュバンの利用規約です。' path='/useterms' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>

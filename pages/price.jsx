@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
@@ -19,6 +20,7 @@ const ScrollRevealContainer = dynamic(
 export default function Price() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='ご利用料金' description='ピアノスタジオ リュバンのご利用料金とキャンセル規定のご案内です。キャンセル料は利用日の1週間前まで3.6%、2〜6日前は50%、前日・当日は100%です。' path='/price' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>

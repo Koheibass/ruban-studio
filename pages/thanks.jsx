@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
@@ -10,6 +11,7 @@ import TopSliderMobile from '@/components/TopSliderMobile';
 export default function Thanks() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='お問い合わせありがとうございました' path='/thanks' noindex />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>

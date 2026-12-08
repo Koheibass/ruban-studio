@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
@@ -18,6 +19,7 @@ const ScrollRevealContainer = dynamic(
 export default function Use() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='ご利用の流れ' description='Webで予約・クレジットカード決済をし、当日は予約完了メールの解除キーでオートロックを開けて入室します。180日前から予約できます。予約から入室までの流れとキャンセル規定をご案内します。' path='/use' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>

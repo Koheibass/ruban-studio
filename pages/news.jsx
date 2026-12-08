@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import { SectionNews } from '@/components/News/SectionNews';
@@ -10,6 +11,7 @@ import TopSliderMobile from '@/components/TopSliderMobile';
 export default function News() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='NEWS' description='ピアノスタジオ リュバンからのお知らせです。' path='/news' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>

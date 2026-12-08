@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 
@@ -12,6 +13,7 @@ import TopSliderMobile from '@/components/TopSliderMobile';
 export default function Studio() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
+            <Seo title='スタジオ案内' description='2024年に全弦・全ハンマーを交換したYAMAHA C3Bと、白を基調にしたよく響くヨーロッパ調の空間。練習、レッスン、セミナー、撮影、配信に使える完全無人のピアノスタジオです。備品とご利用ルールもこちらから。' path='/studio' />
             <AppNav />
             <div className='sm:inline-block hidden'><TopSlider /></div>
             <div className='sm:hidden'><TopSliderMobile /></div>

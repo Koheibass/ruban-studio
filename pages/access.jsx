@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
@@ -17,6 +18,7 @@ const ScrollRevealContainer = dynamic(
 export default function Access() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto text-center">
+            <Seo title='アクセス' description='東京メトロ有楽町線・副都心線 平和台駅から徒歩5分。駐車場はありませんが、近くにコインパーキングがあります。' path='/access' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>
