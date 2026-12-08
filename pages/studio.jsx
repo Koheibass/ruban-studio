@@ -128,12 +128,6 @@ export default function Studio() {
                         </div>
                         <div className='flex justify-center pb-12'>
                             <p className='text-center pb-8 leading-[60px] text-[28px] tracking-[3px]'>
-                                高音質マイク（NEUMANN、AKG）
-                                <br />
-                                高画質カメラ（FUJIFILM X-H2S ）
-                                <br />
-                                （録音録画プランの時のみ録音技師が使用）
-                                <br /><br />
                                 本棚に置いてある楽譜や本も、大切に扱っていただけるのであれば、ご自由にご覧ください
                             </p>
                         </div>
@@ -300,12 +294,6 @@ export default function Studio() {
                                 <br />
                                 コンセント8口
                             </p>
-                            <p className='text-center tracking-[3px] leading-[28px] mt-6 text-[14px]'>
-                                高音質マイク（NEUMANN、AKG）
-                                <br />
-                                高画質カメラ（FUJIFILM X-H2S ）
-                            </p>
-                            <p className='text-center text-[15px] py-1'>（録音録画プランの時のみ録音技師が使用）</p>
                             <p className='leading-[28px] pb-8 pt-4 tracking-[2px]'>
                                 本棚に置いてある楽譜や本も<br />大切に扱っていただけるのであれば<br />ご自由にご覧ください
                             </p>

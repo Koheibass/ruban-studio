@@ -114,12 +114,6 @@ export default function StudioPc() {
                             <br />
                             コンセント8口
                         </p>
-                        <p className='text-center tracking-[3px] leading-[28px] mt-6 text-[14px]'>
-                            高音質マイク（NEUMANN、AKG）
-                            <br />
-                            高画質カメラ（FUJIFILM X-H2S ）
-                        </p>
-                        <p className='text-center text-[15px] py-1 '>（録音録画プランの時のみ録音技師が使用）</p>
                         <p className='leading-[28px] pb-8 pt-4'>
                             本棚に置いてある楽譜や本も、<br />大切に扱っていただけるのであれば、<br />　ご自由にご覧ください。
                         </p>
