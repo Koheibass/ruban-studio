@@ -28,6 +28,7 @@ export default function UseMo() {
                     <p className='text-[12px] tracking-[3px] leading-[24px] pb-2 text-left -indent-4'>・そのため、キャンセルとなった場合には下に定めるキャンセル料を差し引いた金額をご返金いたします。<br /></p>
                     {/*<p className='text-[12px] tracking-[3px] leading-[24px] pb-2 text-left -indent-4'>・前日の23：59まで予約が可能です。当日予約はできません。<br /></p>*/}
                     <p className='text-[12px] tracking-[3px] leading-[24px] pb-2 text-left -indent-4'>・180日前から予約が可能ですが、キャンセルの場合には3.6％の決済手数料がかかってしまいます。ご注意ください。<br /></p>
+                    <p className='text-[12px] tracking-[3px] leading-[24px] pb-2 text-left -indent-4'>・ご予約の変更は、ご利用日の2日前 23:59までに、<Link href="https://line.me/R/ti/p/@542wszff" className='underline whitespace-nowrap' target='_blank' rel='noopener noreferrer'>公式LINE</Link>またはメール（<Link href="mailto:contact@ruban-de-musique.com" className='underline whitespace-nowrap tracking-normal'>contact@ruban-de-musique.com</Link>）にてご連絡ください。それ以降の変更は、キャンセル扱いとなります。<br />例：12月10日のご予約 → <span className='whitespace-nowrap'>12月8日 23:59まで</span><br /><strong>※なお、<span className='text-orange-700'>変更後のご予約のキャンセル</span>は、時期にかかわらずご利用料金の50%（前日・当日は100%）となります。</strong></p>
                 </div>
                 <p className='text-[12px] tracking-[2px] leading-[24px] pt-6 text-center'>
                     キャンセル規定<br />
