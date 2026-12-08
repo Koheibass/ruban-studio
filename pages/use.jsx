@@ -36,10 +36,7 @@ export default function Use() {
                     <div className='py-10 flex justify-center'>
                         <h3 className='font-bold bg-[#F5DAE6] px-5 py-3 leading-[60px] text-[28px] tracking-[24px] text-[#6c4b2d]'>1. Webにてご予約</h3>
                     </div>
-                    <div>
-                        <p className='text-center py-8 tracking-[10px] leading-[40px] text-[35px]'>空き状況確認＆ご予約は<Link href="https://web.star7.jp/mypage/mobile_info.php?p=d09908f508" className='underline font-bold' target='_blank'>こちら</Link>から</p>
-                    </div>
-                    <LineCta className='pb-4' />
+                    <LineCta showReserve className='pt-8 pb-4' />
                     <div className='py-20 ml-[150px]'>
                         <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・ご予約完了メールは必ず保存をお願いします。<br /></p>
                         <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・お支払いはクレジットカードのみのご対応となります。<br /></p>

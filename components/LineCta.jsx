@@ -12,7 +12,7 @@ export const LineCta = ({ showReserve = false, className = '' }) => (
     <div className="flex flex-col items-center gap-3 lg:flex-row lg:gap-6">
       {showReserve && (
         <Link href={RESERVE_URL} target="_blank" rel="noopener noreferrer" className={`${btn} bg-[#BDA06A]`}>
-          空き状況確認・ご予約
+          ご予約はこちら
         </Link>
       )}
       <Link href={LINE_URL} target="_blank" rel="noopener noreferrer" className={`${btn} bg-[#06C755]`}>

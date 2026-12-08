@@ -20,10 +20,7 @@ export default function UseMo() {
                 <div className='pt-1 flex justify-center'>
                     <h3 className='font-bold bg-[#F5DAE6] px-2 py-2 tracking-[4px] text-[#6c4b2d]'>1. Webにてご予約</h3>
                 </div>
-                <div>
-                    <p className='text-center py-8 tracking-[4px] leading-[28px]'>空き状況確認＆ご予約は<br /><Link href="https://web.star7.jp/mypage/mobile_info.php?p=d09908f508" className='underline font-bold' target='_blank'>こちら</Link>から</p>
-                </div>
-                <LineCta className='pb-8' />
+                <LineCta showReserve className='pt-8 pb-8' />
                 <div>
                     <p className='text-[12px] tracking-[3px] leading-[24px] pb-2 text-left -indent-4'>・ご予約完了メールは必ず保存をお願いします。<br /></p>
                     <p className='text-[12px] tracking-[3px] leading-[24px] pb-2 text-left -indent-4'>・お支払いはクレジットカードのみのご対応となります。<br /></p>
