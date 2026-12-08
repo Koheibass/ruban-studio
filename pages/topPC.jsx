@@ -50,7 +50,7 @@ export default function TopPc() {
             </div>
             <div className='mx-6 pt-10'>
                 <p className='text-center tracking-[4px] leading-[28px] text-[24px] pt-6 pb-10'>
-                    より詳細なご利用の流れは<Link href="/use/#usepc" class="underline font-bold">こちら</Link>をご覧ください
+                    より詳しくは<Link href="/use/#usepc" class="underline font-bold">ご利用の流れ</Link>をご覧ください
                 </p>
             </div>
             <LineCta showReserve className='pb-10' />
@@ -79,7 +79,7 @@ export default function TopPc() {
                     飲食も可能ですので（条件あり）
                     小さな交流会にもご利用いただけます♪<br />
                     <br /><br />
-                    設備、備品に関して詳しくは<Link href="/studio/#equipment" class="underline font-bold">こちら</Link>をご覧ください
+                    設備、備品に関して詳しくは<Link href="/studio/#equipment" class="underline font-bold">スタジオ案内</Link>をご覧ください
                 </p>
             </div>
             <h2 className='pt-20 flex justify-center'><img src="photo/top8.jpg" /></h2>

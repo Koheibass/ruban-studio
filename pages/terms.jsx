@@ -13,7 +13,7 @@ import TopSliderMobile from '@/components/TopSliderMobile';
 export default function Terms() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
-            <Seo title='特定商取引法に基づく表記' description='ピアノスタジオ リュバンの特定商取引法に基づく表記です。運営者、所在地、支払方法、キャンセル規定を記載しています。' path='/terms' />
+            <Seo title='特定商取引法に基づく表記' description='ピアノスタジオ リュバンの特定商取引法に基づく表記です。運営者、所在地、支払方法、キャンセル規定を記載しています。' path='/terms' noindex />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>
@@ -43,7 +43,7 @@ export default function Terms() {
                         支払時期：クレジットカード利用の承認が下り次第、すみやかにスタジオ利用キーを発行します。
                     </p>
                     <h4 className='pb-2 font-bold'>キャンセル規定</h4>
-                    <CancelPolicy className='pb-4 text-[14px]' center={false} />
+                    <CancelPolicy className='pb-4 text-[14px]' />
                 </div>
             </main>
             <Footer />

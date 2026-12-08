@@ -62,9 +62,9 @@ export default function TopMo() {
       </div>
       <div className='mx-6 pt-8'>
         <p className='text-center tracking-[4px] leading-[28px] text-[16px]'>
-          より詳細なご利用の流れは
+          より詳しくは
           <br />
-          <Link href="/use" class="underline font-bold">こちら</Link>をご覧ください
+          <Link href="/use" class="underline font-bold">ご利用の流れ</Link>をご覧ください
         </p>
       </div>
       <LineCta showReserve className='pt-8 px-4' />
@@ -96,7 +96,7 @@ export default function TopMo() {
           飲食も可能ですので（条件あり）<br />
           小さな交流会にも<br />ご利用いただけます♪<br />
           <br />
-          設備、備品に関して<br />詳しくは<Link href="/studio/#equipment2" class="underline font-bold">こちら</Link>をご覧ください
+          設備、備品に関して<br />詳しくは<Link href="/studio/#equipment2" class="underline font-bold">スタジオ案内</Link>をご覧ください
         </p>
       </div>
       <h2 className='pt-11'><img src="photo/top8.jpg" /></h2>
