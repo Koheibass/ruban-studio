@@ -1,5 +1,6 @@
 import * as React from 'react';
 import Link from 'next/link';
+import { LineCta } from '@/components/LineCta';
 import dynamic from 'next/dynamic';
 
 const ScrollRevealContainer = dynamic(
@@ -52,6 +53,7 @@ export default function TopPc() {
                     より詳細なご利用の流れは<Link href="/use/#usepc" class="underline font-bold">こちら</Link>をご覧ください
                 </p>
             </div>
+            <LineCta showReserve className='pb-10' />
 
             <div className='mx-6 flex justify-center pt-20'>
                 <ScrollRevealContainer><h2 className='text-[30px] tracking-[2px] pb-10'><img src="photo/riyou1.png" /></h2></ScrollRevealContainer>

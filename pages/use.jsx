@@ -4,6 +4,7 @@ import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
+import { LineCta, LINE_URL } from '@/components/LineCta';
 import { Footer } from '@/components/Footer';
 import BottomNav from '@/components/BottomNav';
 import TopSliderMobile from '@/components/TopSliderMobile';
@@ -38,6 +39,7 @@ export default function Use() {
                     <div>
                         <p className='text-center py-8 tracking-[10px] leading-[40px] text-[35px]'>空き状況確認＆ご予約は<Link href="https://web.star7.jp/mypage/mobile_info.php?p=d09908f508" className='underline font-bold' target='_blank'>こちら</Link>から</p>
                     </div>
+                    <LineCta className='pb-4' />
                     <div className='py-20 ml-[150px]'>
                         <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・ご予約完了メールは必ず保存をお願いします。<br /></p>
                         <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・お支払いはクレジットカードのみのご対応となります。<br /></p>
@@ -45,7 +47,7 @@ export default function Use() {
                         <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・そのため、キャンセルとなった場合には下に定めるキャンセル料を差し引いた金額をご返金いたします。<br /></p>
                         {/*<p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・前日の23：59まで予約が可能です。当日予約はできません。<br /></p>*/}
                         <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・180日前から予約が可能ですが、キャンセルの場合には3.6%の決済手数料がかかってしまいます。ご注意ください。<br /></p>
-                        <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・ご予約の変更は、ご利用日の2日前 23:59までに、<Link href="https://line.me/R/ti/p/@542wszff" className='underline whitespace-nowrap' target='_blank' rel='noopener noreferrer'>公式LINE</Link>またはメール（<Link href="mailto:contact@ruban-de-musique.com" className='underline whitespace-nowrap'>contact@ruban-de-musique.com</Link>）にてご連絡ください。それ以降の変更は、キャンセル扱いとなります。<br />例：12月10日のご予約 → <span className='whitespace-nowrap'>12月8日 23:59まで</span><br /><strong>※なお、<span className='text-orange-700'>変更後のご予約のキャンセル</span>は、時期にかかわらずご利用料金の50%（前日・当日は100%）となります。</strong></p>
+                        <p className='text-[25px] tracking-[3px] leading-[35px] pb-10 text-left -indent-7'>・ご予約の変更は、ご利用日の2日前 23:59までに、<Link href={LINE_URL} className='underline whitespace-nowrap' target='_blank' rel='noopener noreferrer'>公式LINE</Link>またはメール（<Link href="mailto:contact@ruban-de-musique.com" className='underline whitespace-nowrap'>contact@ruban-de-musique.com</Link>）にてご連絡ください。それ以降の変更は、キャンセル扱いとなります。<br />例：12月10日のご予約 → <span className='whitespace-nowrap'>12月8日 23:59まで</span><br /><strong>※なお、<span className='text-orange-700'>変更後のご予約のキャンセル</span>は、時期にかかわらずご利用料金の50%（前日・当日は100%）となります。</strong></p>
                     </div>
                     <p className='text-[40px] tracking-[2px] leading-[24px] py-6 text-center'>
                         キャンセル規定<br />

@@ -1,5 +1,6 @@
 import * as React from 'react';
 import Link from 'next/link';
+import { LineCta } from '@/components/LineCta';
 import dynamic from 'next/dynamic';
 
 
@@ -66,6 +67,7 @@ export default function TopMo() {
           <Link href="/use" class="underline font-bold">こちら</Link>をご覧ください
         </p>
       </div>
+      <LineCta showReserve className='pt-8 px-4' />
       <h2 className='pt-10'><img src="photo/top7.jpg" /></h2>
       <div className='mx-6 text-center pt-14'>
         <ScrollRevealContainer><h2 className='text-[20px] tracking-[2px] font-semibold pb-8'><img src="photo/riyou1.png" /></h2></ScrollRevealContainer>
