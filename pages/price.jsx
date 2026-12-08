@@ -39,11 +39,6 @@ export default function Price() {
                             <br />
                         </p>
                     </div>
-                    <div className='flex justify-center pt-4'>
-                        <p className='text-[30px] tracking-[4px] text-center leading-[28px] pb-8'>
-                            （※録音、録画プランを除く）
-                        </p>
-                    </div>
                     <div className='flex justify-center pt-10'>
                         <h3 className='font-bold inline-block px-2 py-2 tracking-[4px] text-2xl'>キャンセル規定</h3>
                     </div>
@@ -72,9 +67,7 @@ export default function Price() {
                             <p className='text-center py-8 tracking-[4px] leading-[28px]'>オープニング記念価格！</p>
                             <p className='text-[14px] tracking-[4px] text-center leading-[28px] pb-8'> 何曜日でも何時でも、<br /><br />1時間2,000円です。
                                 <br /><br />
-                                ぜひこの機会にご利用ください！！
-                                <br />
-                                （※録音、配信プランを除く）</p>
+                                ぜひこの機会にご利用ください！！</p>
                             <h3 className='font-bold inline-block px-2 py-2 tracking-[4px]'>キャンセル規定</h3>
                             <p className='py-4 text-[11px] tracking-[4px] text-center leading-[28px]'>
                                 利用日の1週間前まで：ご利用料金の3.6%
