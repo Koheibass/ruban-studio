@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { CancelPolicy } from '@/components/CancelPolicy';
 
 import Link from 'next/link';
 
@@ -21,13 +22,7 @@ export default function PriceMo() {
                     <p className='text-[14px] tracking-[4px] text-center leading-[28px] pb-8'>
                         ぜひこの機会にご利用ください！！</p>
                     <h3 className='font-bold inline-block px-2 py-2 tracking-[4px]'>キャンセル規定</h3>
-                    <p className='py-4 text-[11px] tracking-[4px] text-center leading-[28px]'>
-                        利用日の1週間前まで：ご利用料金の3.6%
-                        <br />
-                        利用日の2～6日前まで：ご利用料金の50%
-                        <br />
-                        利用日の前日、当日：ご利用料金の100％
-                    </p>
+                    <CancelPolicy className='py-4 text-[11px] tracking-[1px] leading-[28px]' />
                 </div>
             </div>
             <div className='pt-2 pb-6 leading-[28px] text-[13px] underline text-[#ff9a9a]'><Link href="/">Topに戻る</Link></div>
@@ -45,11 +40,11 @@ export default function PriceMo() {
                                 ぜひこの機会にご利用ください！！</p>
                             <h3 className='font-bold inline-block px-2 py-2 tracking-[4px]'>キャンセル規定</h3>
                             <p className='py-4 text-[11px] tracking-[4px] text-center leading-[28px]'>
-                                利用日の1週間前まで：ご利用料金の3.6%
+                                利用日の7日前まで：決済手数料3.6%のみ
                                 <br />
-                                利用日の2～6日前まで：ご利用料金の50%
+                                利用日の2〜6日前：ご利用料金の50%
                                 <br />
-                                利用日の前日、当日：ご利用料金の100％
+                                利用日の前日・当日：ご利用料金の100%
                             </p>
                         </div>
                     </div>

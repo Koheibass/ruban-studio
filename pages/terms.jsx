@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { CancelPolicy } from '@/components/CancelPolicy';
 import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
@@ -42,13 +43,7 @@ export default function Terms() {
                         支払時期：クレジットカード利用の承認が下り次第、すみやかにスタジオ利用キーを発行します。
                     </p>
                     <h4 className='pb-2 font-bold'>キャンセル規定</h4>
-                    <p className='pb-4 text-[14px]'>
-                        利用日の1週間前まで：ご利用料金の3.6%
-                        <br />
-                        利用日の2～6日前まで：ご利用料金の50%
-                        <br />
-                        利用日の前日、当日：ご利用料金の100％
-                    </p>
+                    <CancelPolicy className='pb-4 text-[14px]' center={false} />
                 </div>
             </main>
             <Footer />

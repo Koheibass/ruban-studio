@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { CancelPolicy } from '@/components/CancelPolicy';
 import { Seo } from '@/components/Seo';
 import TopSlider from '@/components/TopSlider';
 import { AppNav } from '@/components/AppNav';
@@ -20,7 +21,7 @@ const ScrollRevealContainer = dynamic(
 export default function Price() {
     return (
         <div className="flex flex-col relative min-h-lvh font-noto">
-            <Seo title='ご利用料金' description='ピアノスタジオ リュバンのご利用料金とキャンセル規定のご案内です。キャンセル料は利用日の1週間前まで3.6%、2〜6日前は50%、前日・当日は100%です。' path='/price' />
+            <Seo title='ご利用料金' description='ピアノスタジオ リュバンのご利用料金とキャンセル規定のご案内です。キャンセル料は利用日の7日前までは決済手数料3.6%のみ、2〜6日前は50%、前日・当日は100%です。' path='/price' />
             <AppNav />
             <div className='lg:inline-block hidden'><TopSlider /></div>
             <div className='lg:hidden'><TopSliderMobile /></div>
@@ -45,13 +46,7 @@ export default function Price() {
                         <h3 className='font-bold inline-block px-2 py-2 tracking-[4px] text-2xl'>キャンセル規定</h3>
                     </div>
                     <div>
-                        <p className='py-4 text-[11px] tracking-[6px] text-center leading-[40px] text-xl'>
-                            利用日の1週間前まで：ご利用料金の3.6%
-                            <br />
-                            利用日の2～6日前まで：ご利用料金の50%
-                            <br />
-                            利用日の前日、当日：ご利用料金の100％
-                        </p>
+                        <CancelPolicy className='py-4 tracking-[6px] leading-[40px] text-xl' />
                     </div>
                 </div >
                 <div className='pt-8 pb-10 leading-[28px] text-[13px] underline text-[#ff9a9a] text-xl'><Link href="/">Topに戻る</Link></div>
@@ -72,11 +67,11 @@ export default function Price() {
                                 ぜひこの機会にご利用ください！！</p>
                             <h3 className='font-bold inline-block px-2 py-2 tracking-[4px]'>キャンセル規定</h3>
                             <p className='py-4 text-[11px] tracking-[4px] text-center leading-[28px]'>
-                                利用日の1週間前まで：ご利用料金の3.6%
+                                利用日の7日前まで：決済手数料3.6%のみ
                                 <br />
-                                利用日の2～6日前まで：ご利用料金の50%
+                                利用日の2〜6日前：ご利用料金の50%
                                 <br />
-                                利用日の前日、当日：ご利用料金の100％
+                                利用日の前日・当日：ご利用料金の100%
                             </p>
                         </div>
                     </div>
