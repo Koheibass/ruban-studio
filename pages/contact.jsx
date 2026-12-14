@@ -15,6 +15,7 @@ export default function Contact() {
             <main className="grow bg-[#ffffff] px-4 lg:px-20" id="use">
                 <section className="pb-8">
                     <div>
+                        <h1 className="text-center pt-8 text-[20px] tracking-[4px] text-[#937a43]">お問い合わせ</h1>
                         <div className="text-center my-4 text-[#937a43] lg:text-[100%] py-4">ピアノスタジオ リュバンへのお問い合わせは、<br />こちらからお願いいたします。</div>
                         <form action="https://hyperform.jp/api/HKS3S6BK" method="post" noValidate id="contact-form" className="gap-4 grid-cols-1 grid text-[#937a43]">
                             <div>
