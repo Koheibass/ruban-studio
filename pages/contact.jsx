@@ -4,6 +4,7 @@ import { Seo } from '@/components/Seo';
 import { AppNav } from '@/components/AppNav';
 import Link from 'next/link';
 import { Footer } from '@/components/Footer';
+import { LineCta } from '@/components/LineCta';
 
 
 
@@ -17,6 +18,7 @@ export default function Contact() {
                     <div>
                         <h1 className="text-center pt-8 text-[20px] tracking-[4px] text-[#937a43]">お問い合わせ</h1>
                         <div className="text-center my-4 text-[#937a43] lg:text-[100%] py-4">ピアノスタジオ リュバンへのお問い合わせは、<br />こちらからお願いいたします。</div>
+                        <LineCta className='pb-8 text-[#937a43]' />
                         <form action="https://hyperform.jp/api/HKS3S6BK" method="post" noValidate id="contact-form" className="gap-4 grid-cols-1 grid text-[#937a43]">
                             <div>
                                 <label htmlFor="name" className="font-medium block bg-inherit text-[.875rem] leading-none mb-2">お名前</label>
